@@ -4,13 +4,14 @@ This repository provides the code for the paper *"SCOPE: Sequential Causal Optim
 ## Overview
 1) Results: resulting figures of the experiments shown in the paper and of additional experiments.
 2) Code: a short explanation of the purpose of each file in the repository.
-1) SimBPIC17: the process model (DFG) of the novel SimBPIC17 semi-synthetic benchmark for sequential PresPM.
+3) SimBPIC17: the process model (DFG) of the novel SimBPIC17 semi-synthetic benchmark for sequential PresPM.
 
 # 1. Results
 Below are the main results of the paper, and additional results. For each experiment we used 10 different random seeds.
 
 ## Main
 ### SimBank
+> **Note on the SimBank simulator.** *The `SimBank/` folder in this repository is a snapshot of the simulator as it was used for the experiments in this paper, and is kept here so that the results can be reproduced. It is not the latest version of SimBank. For the current, maintained version (including later corrections), please use the [official SimBank repository](https://github.com/JakobDeMoorKULstudent/SimBank).*
 #### Varying training size (SCOPE & SEP: S-learner, XGBoost)
 ![Varying training size (SCOPE & SEP: S-learner, XGBoost)](src/utils/results_tools/figures/training_sizes.png)
 #### Varying learner types (10K; SCOPE & SEP: XGBoost)
